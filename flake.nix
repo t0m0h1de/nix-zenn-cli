@@ -18,13 +18,13 @@
           in
           {
           pname = "zenn-cli";
-          version = "0.5.14";
+          version = "0.5.18";
 
           src = pkgs.fetchFromGitHub {
             owner = "zenn-dev";
             repo = "zenn-editor";
             rev = "v${finalAttrs.version}";
-            hash = "sha256-Nae83b3q164o8XjvQKdtY1WTRTXRVXO5af6QyzGjRJ4=";
+            hash = "sha256-XByhze+lJmBF5n7lfT/+Kd/I5NxjgJvRfKYEcbI5AbA=";
           };
 
           sourceRoot = "source";
@@ -42,7 +42,7 @@
             inherit (finalAttrs) pname version src pnpmWorkspaces;
             inherit pnpm;
             fetcherVersion = 3;
-            hash = "sha256-D2LHSxrEquMDDLnDTZ44LIh4dwfnyw+w6fVsxe8/NZY=";
+            hash = "sha256-sNblQhgSjgPrCxQARFO4tRzuzUp7KIYdiicYZiP8DyY=";
           };
 
           preBuild = ''
