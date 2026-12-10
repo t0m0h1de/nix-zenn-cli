@@ -18,13 +18,13 @@
           in
           {
           pname = "zenn-cli";
-          version = "0.5.18";
+          version = "0.5.19";
 
           src = pkgs.fetchFromGitHub {
             owner = "zenn-dev";
             repo = "zenn-editor";
             rev = "v${finalAttrs.version}";
-            hash = "sha256-XByhze+lJmBF5n7lfT/+Kd/I5NxjgJvRfKYEcbI5AbA=";
+            hash = "sha256-uDQNdFaQ6GkVqQrMm1WUnM3gMgRe43rRt4DRJq8Cl9c=";
           };
 
           sourceRoot = "source";
