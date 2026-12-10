@@ -22,7 +22,7 @@ jobs:
         nix_path: nixpkgs=channel:nixpkgs-unstable
 
     - name: Setup Cachix
-      uses: cachix/cachix-action@18cf96c7c98e048e10a83abd92116114cd8504be # v14
+      uses: cachix/cachix-action@982fc1dcbd6f7b2fc2fffb14df5755bd482f4a1d # v18.0.0
       with:
         name: t0m0h1de-zenn
         authToken: '${{ secrets.CACHIX_AUTH_TOKEN }}'
